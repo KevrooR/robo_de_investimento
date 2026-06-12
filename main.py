@@ -74,7 +74,7 @@ def pipeline():
             }
             resultado_final.append(acao)
 
-            print("Gerando análise com gpt-oss:20b")
+            print("Gerando análise com IA")
             # Chama as funções do módulo analyzer
             prompt = gerar_prompt_analise(acao)
             analise = analisar_com_ollama(prompt)

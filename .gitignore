@@ -1,11 +1,32 @@
-# Arquivos de log e análise gerados
-*.json
+# === Dados gerados ===
 /analises_txt/
+acoes_filtradas_completas.json
+analises_ollama.json
 
-# Arquivos temporários do VS Code
-.vscode/
-tempCodeRunnerFile.py
+# === Node.js ===
+node_modules/
+dist/
+.env
+.env.local
+.env.*.local
 
-# Arquivos de cache do Python
+# === Python ===
 __pycache__/
 *.pyc
+*.pyo
+.venv/
+venv/
+
+# === Build outputs ===
+/client/dist/
+/server/dist/
+
+# === Logs ===
+*.log
+npm-debug.log*
+
+# === Editor ===
+.vscode/
+.idea/
+*.swp
+tempCodeRunnerFile.py

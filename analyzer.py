@@ -63,7 +63,7 @@ Analise a ação {acao['Papel']} - {empresa} considerando os seguintes fundament
 def analisar_com_ollama(prompt: str) -> str:
     try:
         response = client.generate(
-            model='gpt-oss:20b',
+            model='llama3:latest',
             prompt=prompt,
             options={
                 'temperature': 0.7,
